@@ -68,3 +68,6 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-04,ETH,1019,1577,1640,1538,daily,,open
 2026-12-04,ZEC,1020,912.5,980,883,daily,,open
 2026-12-04,BNB,1034,499.3,528,491,midday,,open
+2026-12-05,BTC,1066,44441,47000,43000,daily,,open
+2026-12-05,ETH,1067,1400,1430,1357,daily,,open
+2026-12-05,HYPE,1068,59.7,62.4,56.8,daily,,open
