@@ -72,3 +72,6 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-05,ETH,1067,1400,1430,1357,daily,,open
 2026-12-05,HYPE,1068,59.7,62.4,56.8,daily,,open
 2026-12-05,TRX,1069,0.2588,0.2709,0.2544,midday,,open
+2026-12-06,BTC,1084,44033,45900,42900,daily,,open
+2026-12-06,ETH,1085,1391,1430,1325,daily,,open
+2026-12-06,SOL,1086,58.65,59.8,56.5,daily,,open
