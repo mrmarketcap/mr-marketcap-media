@@ -1,1 +1,1 @@
-{"week": "2026-W49", "msg": 951, "events": [{"kind": "nfp", "utc": "2026-12-04T13:30:00Z", "forecast": "92K", "u_forecast": "4.1%", "base": "2026-M10", "replied": true}]}
+{"week": "2026-W50", "msg": 1132, "fed_utc": "2026-12-09T19:00:00Z", "events": [{"kind": "cpi", "utc": "2026-12-10T13:30:00Z", "forecast": "-0.1%", "base": "2026-M10"}]}
