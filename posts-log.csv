@@ -88,3 +88,6 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-09,ETH,1161,1423,1520,1400,daily,,open
 2026-12-09,DOGE,1162,0.0484,0.0508,0.0478,daily,,open
 2026-12-09,NEAR,1167,2.81,2.95,2.70,midday,,open
+2026-12-10,BTC,1191,48903,51100,46800,daily,,open
+2026-12-10,ETH,1192,1482,1540,1400,daily,,open
+2026-12-10,SUI,1193,0.6004,0.614,0.579,daily,,open
