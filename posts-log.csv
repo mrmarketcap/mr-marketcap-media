@@ -96,3 +96,6 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-11,ETH,1213,1452.8,1540,1400,daily,,open
 2026-12-11,BNB,1214,442.2,468,436,daily,,open
 2026-12-11,XLM,1218,0.1208,0.1275,0.1164,midday,,open
+2026-12-12,BTC,1231,47607,48800,45650,daily,,open
+2026-12-12,ETH,1232,1460,1510,1400,daily,,open
+2026-12-12,ADA,1233,0.1262,0.1335,0.1223,daily,,open
