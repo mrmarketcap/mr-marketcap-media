@@ -99,3 +99,4 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-12,BTC,1231,47607,48800,45650,daily,,open
 2026-12-12,ETH,1232,1460,1510,1400,daily,,open
 2026-12-12,ADA,1233,0.1262,0.1335,0.1223,daily,,open
+2026-12-12,BCH,1236,185.4,193.5,178.4,midday,,open
