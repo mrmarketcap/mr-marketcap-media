@@ -103,3 +103,4 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-13,BTC,1245,48099,48800,45650,daily,,open
 2026-12-13,ETH,1246,1474.8,1480,1400,daily,,open
 2026-12-13,UNI,1247,3.955,4.12,3.65,daily,,open
+2026-12-13,LTC,1251,40.48,40.8,37.8,midday,,open
