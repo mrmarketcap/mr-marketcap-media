@@ -111,3 +111,4 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-15,BTC,1276,44724,45900,44450,daily,,open
 2026-12-15,ETH,1277,1378.4,1420,1365,daily,,open
 2026-12-15,XRP,1278,0.742,0.766,0.735,daily,,open
+2026-12-15,NEAR,1285,2.3056,2.49,2.26,midday,,open
