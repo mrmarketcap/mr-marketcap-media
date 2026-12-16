@@ -115,3 +115,4 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-16,BTC,1297,45006.9,46200,43700,daily,,open
 2026-12-16,ETH,1298,1408.3,1425,1350,daily,,open
 2026-12-16,HYPE,1299,63.6,65.4,59,daily,,open
+2026-12-16,TAO,1305,152.7,155.5,139.8,midday,,open
