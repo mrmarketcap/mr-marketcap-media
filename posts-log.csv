@@ -119,3 +119,4 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2026-12-17,BTC,1312,44997,46200,43700,daily,,open
 2026-12-17,ETH,1313,1396,1425,1350,daily,,open
 2026-12-17,AVAX,1314,5.81,5.85,5.55,daily,,open
+2026-12-17,ZEC,1316,663,690,594,midday,,open
