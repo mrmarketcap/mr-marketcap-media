@@ -129,3 +129,6 @@ date,ticker,message_id,price_at_post,bull_trigger,bear_trigger,post_type,reporte
 2027-01-01,ETH,1508,1590.14,1660,1550,daily,,open
 2027-01-01,LINK,1509,7.36,7.93,7.27,daily,,open
 2027-01-01,NEAR,1512,2.697,2.7,2.47,midday,,open
+2027-01-02,BTC,1574,47176.3,48100,46400,daily,,open
+2027-01-02,ETH,1575,1535.25,1600,1520,daily,,open
+2027-01-02,SOL,1576,57.75,60,56.5,daily,,open
